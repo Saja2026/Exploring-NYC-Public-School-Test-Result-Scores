@@ -22,7 +22,4 @@ The goal of this project is to answer three core questions from `schools.csv`:
 - `README.md`: Project summary and results.
 - Project notebook/script: Data cleaning, aggregation, and output DataFrames.
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Saja2026/Exploring-NYC-Public-School-Test-Result-Scores.git](https://github.com/Saja2026/Exploring-NYC-Public-School-Test-Result-Scores.git)
+
